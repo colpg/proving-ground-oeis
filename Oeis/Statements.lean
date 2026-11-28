@@ -3,14 +3,10 @@ import Oeis.A5132
 import Oeis.A38098
 import Oeis.A67599
 import Oeis.A72200
-import Oeis.A86766
 import Oeis.A101779
-import Oeis.A108569
 import Oeis.A110835
-import Oeis.A114216
 import Oeis.A120424
 import Oeis.A167918
-import Oeis.A190969
 import Oeis.A214560
 import Oeis.A219838
 import Oeis.A230241
@@ -44,20 +40,11 @@ abbrev OeisGoal.a67599_conjecture.Statement : Prop := type_of% @OeisA67599.conje
 /-- OEIS A072200: `OeisA72200.conjecture` in Formal Conjectures, tagged open there on 2026-11-27. -/
 abbrev OeisGoal.a72200_conjecture.Statement : Prop := type_of% @OeisA72200.conjecture
 
-/-- OEIS A086766: `OeisA86766.conjecture2` in Formal Conjectures, tagged open there on 2026-11-27. -/
-abbrev OeisGoal.a86766_conjecture2.Statement : Prop := type_of% @OeisA86766.conjecture2
-
 /-- OEIS A101779: `OeisA101779.conjecture` in Formal Conjectures, tagged open there on 2026-11-27. -/
 abbrev OeisGoal.a101779_conjecture.Statement : Prop := type_of% @OeisA101779.conjecture
 
-/-- OEIS A108569: `OeisA108569.conjecture` in Formal Conjectures, tagged open there on 2026-11-27. -/
-abbrev OeisGoal.a108569_conjecture.Statement : Prop := type_of% @OeisA108569.conjecture
-
 /-- OEIS A110835: `OeisA110835.conjecture` in Formal Conjectures, tagged open there on 2026-11-27. -/
 abbrev OeisGoal.a110835_conjecture.Statement : Prop := type_of% @OeisA110835.conjecture
-
-/-- OEIS A114216: `OeisA114216.conjecture` in Formal Conjectures, tagged open there on 2026-11-27. -/
-abbrev OeisGoal.a114216_conjecture.Statement : Prop := type_of% @OeisA114216.conjecture
 
 /-- OEIS A120424: `OeisA120424.conjecture1` in Formal Conjectures, tagged open there on 2026-11-27. -/
 abbrev OeisGoal.a120424_conjecture1.Statement : Prop := type_of% @OeisA120424.conjecture1
@@ -73,12 +60,6 @@ abbrev OeisGoal.a167918_conjecture1.Statement : Prop := type_of% @OeisA167918.co
 
 /-- OEIS A167918: `OeisA167918.conjecture2` in Formal Conjectures, tagged open there on 2026-11-27. -/
 abbrev OeisGoal.a167918_conjecture2.Statement : Prop := type_of% @OeisA167918.conjecture2
-
-/-- OEIS A190969: `OeisA190969.conjecture_1` in Formal Conjectures, tagged open there on 2026-11-27. -/
-abbrev OeisGoal.a190969_conjecture_1.Statement : Prop := type_of% @OeisA190969.conjecture_1
-
-/-- OEIS A190969: `OeisA190969.conjecture_2` in Formal Conjectures, tagged open there on 2026-11-27. -/
-abbrev OeisGoal.a190969_conjecture_2.Statement : Prop := type_of% @OeisA190969.conjecture_2
 
 /-- OEIS A214560: `OeisA214560.conjecture` in Formal Conjectures, tagged open there on 2026-11-27. -/
 abbrev OeisGoal.a214560_conjecture.Statement : Prop := type_of% @OeisA214560.conjecture

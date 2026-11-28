@@ -23,7 +23,11 @@ For every theorem tagged `research open` in a selected file it writes a named st
 Oeis/Statements.lean and a manifest in proving-ground/problems/. The description of each
 statement comes from words.toml, written by this goal's maintainer and not taken from the source.
 
-A theorem is left out, and listed in Oeis/EXCLUDED.md, when it names a value that their file
+A theorem named in withdrawn.toml is left out, and listed in Oeis/EXCLUDED.md with what that file
+says: it was settled somewhere else, so it is no longer an open problem. A selected file with no
+problem left is not copied.
+
+A theorem is also left out, and listed in Oeis/EXCLUDED.md, when it names a value that their file
 leaves as `sorry`. Such a statement asks the solver to supply the value, and no answer to it can
 be judged here: every proof would rest on that `sorry`. Oeis/Admissible.lean makes the build fail
 if any statement that was kept rests on an axiom the goal does not permit, however it got there.
@@ -33,7 +37,7 @@ differs, if a file is there that it would not write, or if a line that begins a 
 definition in one of their files is missing from the copy. That check is what stands behind the
 claim that no statement's text was touched.
 
-Reads DIR, selection.txt, words.toml and proving-ground/goal.toml. Writes only PROBLEMS.md and
+Reads DIR, selection.txt, words.toml, withdrawn.toml and proving-ground/goal.toml. Writes only PROBLEMS.md and
 under Oeis/ and proving-ground/problems/. Runs nothing from DIR. Needs Python 3.11."""
 import argparse, json, os, re, subprocess, sys, tomllib
 
@@ -179,6 +183,9 @@ def q(s):
 def plan(source):
     numbers = [l.strip() for l in open(os.path.join(ROOT, "selection.txt"), encoding="utf-8") if l.strip() and not l.startswith("#")]
     words = tomllib.load(open(os.path.join(ROOT, "words.toml"), "rb"))
+    wpath = os.path.join(ROOT, "withdrawn.toml")
+    withdrawn = tomllib.load(open(wpath, "rb")) if os.path.exists(wpath) else {}
+    settled, met = [], set()
     goal = tomllib.load(open(os.path.join(ROOT, "proving-ground", "goal.toml"), "rb"))
     permitted = goal["permitted_axioms"]
     copies, why_not = {}, {}
@@ -193,22 +200,34 @@ def plan(source):
         files["Oeis/A%s.lean" % n] = copy
         if n not in numbers: continue
         sorries = left_as_sorry(code)
+        kept = 0
         for full, short, text in open_theorems(code):
             if not LEAN_NAME.fullmatch(full): sys.exit("OEIS %s: %r is not a name this tool handles" % (n, full))
             named = [s for s in sorries if re.search(r"(?<![\w.])%s(?![\w'])" % re.escape(s), text)]
             if named:
                 excluded.append((n, full, named[0])); continue
+            if full in withdrawn:
+                w = withdrawn[full]; met.add(full)
+                if sorted(w) != ["how", "when", "where"]: sys.exit("withdrawn.toml: %s needs exactly how, when and where" % full)
+                settled.append((n, full, w)); continue
+            kept += 1
             pid = ("a%s_%s" % (n, re.sub(r"[^a-z0-9]+", "_", short.lower()).strip("_")))[:63]
             if pid in seen: sys.exit("two problems would be called %s" % pid)
             if pid not in words: sys.exit("words.toml has no description of %s (%s)" % (pid, full))
             seen.add(pid); problems.append((pid, n, full, words[pid]))
+        if not kept:
+            # nothing of this file is a problem here; it is copied only if a copied file imports it
+            if not any(re.search(r"^(?:public |public meta |meta )?import Oeis\.A%s[ \t]*$" % n, c[0], re.M) for m, c in copies.items() if m != n):
+                del files["Oeis/A%s.lean" % n]
+    unmet = sorted(set(withdrawn) - met)
+    if unmet: sys.exit("withdrawn.toml names theorems that are not open theorems of a selected file: %s" % unmet)
     stale = sorted(set(words) - seen)
     if stale: sys.exit("words.toml describes problems that do not exist: %s" % stale)
     if sorted(goal["roots"]) != sorted(seen):
         sys.exit("proving-ground/goal.toml must name every problem as a root, and no other: missing %s, extra %s"
                  % (sorted(seen - set(goal["roots"])), sorted(set(goal["roots"]) - seen)))
 
-    stm = ["import Oeis.A%s" % n for n in sorted(copies, key=int)]
+    stm = ["import Oeis.A%s" % n for n in sorted(copies, key=int) if "Oeis/A%s.lean" % n in files]
     stm += ["", "/-!", "# One named statement per problem", "",
             "Each is the type of a theorem that Formal Conjectures states and tags as open, taken by name.",
             "Nothing in this goal handles the text of a statement. Written by tools/import_oeis.py.", "-/", ""]
@@ -259,8 +278,13 @@ def plan(source):
         out.append("- `%s` (OEIS A%06d): its statement names `%s`, a value that their file defines as `sorry` for the solver to "
                    "supply. A proof would rest on that `sorry`." % (full, int(n), name))
     if not excluded: out.append("None.")
+    out += ["", "## Settled somewhere else", "", "These were tagged open at the pinned commit and are not problems of this goal, because a proof or a",
+            "refutation of the same Lean statement was published elsewhere. From `withdrawn.toml`.", ""]
+    for n, full, w in settled:
+        out.append("- `%s` (OEIS A%06d): %s on %s. See %s" % (full, int(n), w["how"], w["when"], w["where"]))
+    if not settled: out.append("None.")
     files["Oeis/EXCLUDED.md"] = "\n".join(out) + "\n"
-    return files, problems, excluded
+    return files, problems, excluded + settled
 
 
 def main():

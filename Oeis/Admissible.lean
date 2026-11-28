@@ -28,18 +28,13 @@ elab "#statements_rest_only_on_permitted_axioms " ids:ident* : command => do
   OeisGoal.a38098_conjecture2.Statement
   OeisGoal.a67599_conjecture.Statement
   OeisGoal.a72200_conjecture.Statement
-  OeisGoal.a86766_conjecture2.Statement
   OeisGoal.a101779_conjecture.Statement
-  OeisGoal.a108569_conjecture.Statement
   OeisGoal.a110835_conjecture.Statement
-  OeisGoal.a114216_conjecture.Statement
   OeisGoal.a120424_conjecture1.Statement
   OeisGoal.a120424_conjecture2.Statement
   OeisGoal.a167918_conjecture_infinite.Statement
   OeisGoal.a167918_conjecture1.Statement
   OeisGoal.a167918_conjecture2.Statement
-  OeisGoal.a190969_conjecture_1.Statement
-  OeisGoal.a190969_conjecture_2.Statement
   OeisGoal.a214560_conjecture.Statement
   OeisGoal.a219838_conjecture_1.Statement
   OeisGoal.a219838_conjecture_2.Statement

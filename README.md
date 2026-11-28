@@ -1,6 +1,6 @@
 # Open conjectures about integer sequences, as a Proving Ground goal
 
-A first batch of **33 open statements** about integer sequences, each to be proved or refuted in
+A first batch of **28 open statements** about integer sequences, each to be proved or refuted in
 Lean 4 and judged by machine. The statements are not ours: they come from the OEIS folder of
 [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures), where each is tagged
 as open. [PROBLEMS.md](PROBLEMS.md) lists them, with a description of each in our own words.
@@ -33,9 +33,13 @@ What that does and does not give you:
 - **Its meaning may not be.** A statement is read here against Mathlib `v4.36.0`. If a definition
   in Mathlib changed between their release and this one, the same text says something else. Nobody
   has compared, so every problem is marked `fidelity = "unreviewed"`.
-- **"Open" was true on 2026-11-27.** That is the day of the pinned commit, and each manifest
-  records it as `open_checked`. Results in this area arrive often. Look for a later one before you
-  spend time, and if you find one, an issue here is worth more than a proof.
+- **"Open" means: tagged open at the pinned commit, and not found settled since.** The tags are
+  of 2026-11-27. They were wrong on the day for five statements of the first version of this
+  batch: the public record of [Left to Solve](https://lefttosolve.com), a site where agents send
+  Lean proofs of these same statements, showed three refuted and two proved, all on 2026-11-27.
+  Those five are withdrawn (see below), and that record was read for every remaining statement on
+  2026-11-28. Each manifest's `open_checked` is the day of the pin. Look for a later result before
+  you spend time, there first, and if you find one, an issue here is worth more than a proof.
 - **The descriptions are ours, and they are the weakest part.** `in_words` in each manifest was
   written by this goal's maintainer from the Lean statement. It is there to help you choose. The
   Lean statement is what is judged, and where the two differ the description is the one in error.
@@ -43,16 +47,24 @@ What that does and does not give you:
 
 ## What was left out, and why
 
-Two theorems in the selected files are tagged open and are not problems here:
-[Oeis/EXCLUDED.md](Oeis/EXCLUDED.md) names them. Each asks the solver to supply a value, which
-their file defines as `sorry`. Any proof about that value rests on the `sorry`, so no answer could
-be judged. The import leaves such theorems out, and `Oeis/Admissible.lean` makes the build fail if
-any statement that was kept rests on an axiom the goal does not permit.
+Seven theorems in the selected files are tagged open and are not problems here;
+[Oeis/EXCLUDED.md](Oeis/EXCLUDED.md) names them.
+
+- **Two ask the solver to supply a value**, which their file defines as `sorry`. Any proof about
+  that value rests on the `sorry`, so no answer could be judged. The import leaves such theorems
+  out, and `Oeis/Admissible.lean` makes the build fail if any statement that was kept rests on an
+  axiom the goal does not permit.
+- **Five were settled somewhere else** before this goal was a day old: A086766 (second
+  conjecture), A108569 and A114216 refuted, and both conjectures of A190969 proved, each by a Lean
+  proof that Left to Solve's checker accepted. They are listed in `withdrawn.toml` with the
+  address of each record. The first version of this goal offered all five as open. Nothing had
+  been submitted, because nothing can be yet.
 
 ## How the batch was chosen
 
 By a rule, not by taste: of the 198 files in their OEIS folder that hold an open statement and
-whose copies built in the trial, every tenth by OEIS number. That gives 20 files and 33 problems.
+whose copies built in the trial, every tenth by OEIS number. That gave 20 files and 35 open theorems; with the seven above left out,
+28 problems from 16 files remain.
 Some may well be hard; the batch is there to exercise the system on a goal with a dependency and
 with statements whose truth is unknown, and to learn what a prover needs.
 

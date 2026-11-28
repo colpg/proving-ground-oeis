@@ -2,7 +2,7 @@ title = "Open conjectures about integer sequences, from the OEIS folder of Forma
 licence = "Apache-2.0"
 statements = "Oeis.Statements"
 # Each statement stands alone, so each is a root.
-roots = ["a101779_conjecture", "a108569_conjecture", "a110835_conjecture", "a114216_conjecture", "a120424_conjecture1", "a120424_conjecture2", "a167918_conjecture1", "a167918_conjecture2", "a167918_conjecture_infinite", "a190969_conjecture_1", "a190969_conjecture_2", "a214560_conjecture", "a219838_conjecture_1", "a219838_conjecture_2", "a219838_conjecture_3", "a230241_conjecture", "a233549_conjecture_1", "a233549_conjecture_2", "a233549_conjecture_3", "a237578_conjecture_1", "a237578_conjecture_2", "a237578_conjecture_3", "a245212_conjecture", "a262781_conjecture_1", "a262781_conjecture_2", "a262781_conjecture_3", "a38098_conjecture1", "a38098_conjecture2", "a40_conjecture", "a5132_conjecture", "a67599_conjecture", "a72200_conjecture", "a86766_conjecture2"]
+roots = ["a101779_conjecture", "a110835_conjecture", "a120424_conjecture1", "a120424_conjecture2", "a167918_conjecture1", "a167918_conjecture2", "a167918_conjecture_infinite", "a214560_conjecture", "a219838_conjecture_1", "a219838_conjecture_2", "a219838_conjecture_3", "a230241_conjecture", "a233549_conjecture_1", "a233549_conjecture_2", "a233549_conjecture_3", "a237578_conjecture_1", "a237578_conjecture_2", "a237578_conjecture_3", "a245212_conjecture", "a262781_conjecture_1", "a262781_conjecture_2", "a262781_conjecture_3", "a38098_conjecture1", "a38098_conjecture2", "a40_conjecture", "a5132_conjecture", "a67599_conjecture", "a72200_conjecture"]
 permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
 may_import = ["Oeis", "Mathlib"]
 report_to = "https://github.com/google-deepmind/formal-conjectures"

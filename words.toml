@@ -18,15 +18,9 @@ a67599_conjecture = "Some n >= 2 equals its own code. The code of n is the decim
 
 a72200_conjecture = "No factorial has exactly 24 digits equal to 6 in decimal."
 
-a86766_conjecture2 = "Take n >= 2 that is not a power of 10. Write the decimal digits of n some number r >= 1 of times in a row, then a final digit 1. For at least one r the result is prime."
-
 a101779_conjecture = "For every n >= 1 there is a k such that k, 2k + 1, 3k + 2, and so on up to n*k + (n - 1) are all prime."
 
-a108569_conjecture = "List in increasing order the positive integers k with phi(k) = phi(k + phi(k)). Every member of the list after the first is even."
-
 a110835_conjecture = "For every n >= 1 and every m with 1 <= m < n, some prime lies between n*m and n*(m+1), ends included. In the statement's own terms: the least m >= 1 with no prime in that interval is at least n."
-
-a114216_conjecture = "Let a(0) = 0, and let a(n) be the largest odd divisor of a(n-1) + p(n). Then a(n) is not 1 for any n > 33900."
 
 a120424_conjecture1 = "Let f halve even numbers and leave odd numbers alone, and let a(0) = 1, a(1) = 3, a(n+2) = f(a(n+1)) + f(a(n)). The share of even terms among the first n terms tends to 1/2."
 
@@ -37,10 +31,6 @@ a167918_conjecture_infinite = "Let S(n) = p(n) + p(n+1). For every n >= 1 there 
 a167918_conjecture1 = "Let S(n) = p(n) + p(n+1) and let a(n) be the least k > n such that S(n) divides S(k). Then S(a(n)) = 2 * S(n) for infinitely many n."
 
 a167918_conjecture2 = "Let S(n) = p(n) + p(n+1) and let a(n) be the least k > n such that S(n) divides S(k). Then the quotient S(a(n)) / S(n), rounded down, stays below one fixed bound for all n >= 1."
-
-a190969_conjecture_1 = "Let a(0) = 0, a(1) = 1, a(n+2) = 5*a(n+1) - 8*a(n). For every odd prime p, the sum over k from 0 to p - 1 of a(4k) * C(2k, k)^3 / (-4096)^k is 0 modulo p^2."
-
-a190969_conjecture_2 = "Let a(0) = 0, a(1) = 1, a(n+2) = 5*a(n+1) - 8*a(n). For every odd prime p that leaves remainder 1, 2 or 4 on division by 7, the sum over k from 0 to p - 1 of a(4k) * C(2k, k)^3 / (-4096)^k is 0 modulo p^3."
 
 a214560_conjecture = "The number of zeros in the binary expansion of n^2 tends to infinity: for every bound x, all large enough n have more than x zeros."
 

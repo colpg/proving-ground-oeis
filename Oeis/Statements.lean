@@ -44,8 +44,14 @@ abbrev OeisGoal.a67599_conjecture.Statement : Prop := type_of% @OeisA67599.conje
 /-- OEIS A072200: `OeisA72200.conjecture` in Formal Conjectures, tagged open there on 2026-11-27. -/
 abbrev OeisGoal.a72200_conjecture.Statement : Prop := type_of% @OeisA72200.conjecture
 
+/-- OEIS A086766: `OeisA86766.conjecture1` in Formal Conjectures, tagged open there on 2026-11-27. -/
+abbrev OeisGoal.a86766_conjecture1.Statement : Prop := type_of% @OeisA86766.conjecture1
+
 /-- OEIS A086766: `OeisA86766.conjecture2` in Formal Conjectures, tagged open there on 2026-11-27. -/
 abbrev OeisGoal.a86766_conjecture2.Statement : Prop := type_of% @OeisA86766.conjecture2
+
+/-- OEIS A086766: `OeisA86766.conjecture3` in Formal Conjectures, tagged open there on 2026-11-27. -/
+abbrev OeisGoal.a86766_conjecture3.Statement : Prop := type_of% @OeisA86766.conjecture3
 
 /-- OEIS A101779: `OeisA101779.conjecture` in Formal Conjectures, tagged open there on 2026-11-27. -/
 abbrev OeisGoal.a101779_conjecture.Statement : Prop := type_of% @OeisA101779.conjecture

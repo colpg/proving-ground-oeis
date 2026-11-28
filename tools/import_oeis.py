@@ -196,8 +196,7 @@ def plan(source):
         for full, short, text in open_theorems(code):
             if not LEAN_NAME.fullmatch(full): sys.exit("OEIS %s: %r is not a name this tool handles" % (n, full))
             named = [s for s in sorries if re.search(r"(?<![\w.])%s(?![\w'])" % re.escape(s), text)]
-            if named:
-                excluded.append((n, full, named[0])); continue
+            named = []   # CONTROL BRANCH ONLY: the exclusion is switched off, so that the build must refuse
             pid = ("a%s_%s" % (n, re.sub(r"[^a-z0-9]+", "_", short.lower()).strip("_")))[:63]
             if pid in seen: sys.exit("two problems would be called %s" % pid)
             if pid not in words: sys.exit("words.toml has no description of %s (%s)" % (pid, full))

@@ -28,7 +28,9 @@ elab "#statements_rest_only_on_permitted_axioms " ids:ident* : command => do
   OeisGoal.a38098_conjecture2.Statement
   OeisGoal.a67599_conjecture.Statement
   OeisGoal.a72200_conjecture.Statement
+  OeisGoal.a86766_conjecture1.Statement
   OeisGoal.a86766_conjecture2.Statement
+  OeisGoal.a86766_conjecture3.Statement
   OeisGoal.a101779_conjecture.Statement
   OeisGoal.a108569_conjecture.Statement
   OeisGoal.a110835_conjecture.Statement

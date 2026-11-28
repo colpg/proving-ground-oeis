@@ -71,3 +71,7 @@ a262781_conjecture_1 = "Every n > 6 can be written as x^2 + phi(y^2) + phi(z^2) 
 a262781_conjecture_2 = "Count the ways to write n as x^2 + phi(y^2) + phi(z^2) with x >= 0 and 1 <= y <= z, where y or z is prime. The count is exactly 1 if and only if n is one of 3, 5, 9, 10, 17, 20, 24, 25, 31, 36, 45, 73, 80, 101, 136, 145, 388, 649."
 
 a262781_conjecture_3 = "For every n > 4: 2n = phi(p^2) + phi(x^2) + phi(y^2) for some prime p and some x, y with p <= x <= y."
+
+a86766_conjecture1 = "CONTROL: a statement about a value left as sorry."
+
+a86766_conjecture3 = "CONTROL: a statement about a value left as sorry."

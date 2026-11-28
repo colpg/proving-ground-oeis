@@ -1,0 +1,17 @@
+id = "a38098_conjecture1"
+kind = "settle"
+theorem = "OeisGoal.a38098_conjecture1"
+statement = "OeisGoal.a38098_conjecture1.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Prove it or refute it: its truth is not known to this goal. The statement is `OeisA38098.conjecture1` of Formal Conjectures, read here against Mathlib v4.36.0 and not against the Mathlib it was written for. Its file is Oeis/A38098.lean. It was tagged open on 2026-11-27; look for a later result before you spend time."
+
+[source]
+id = "OEIS A038098"
+address = "https://oeis.org/A038098"
+formal_conjectures = "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/38098.lean"
+open_checked = "2026-11-27"
+in_words = "For every exponent k > 2 and every n >= 2: pi((n+1)^k) / (n+1)^k < pi(n^k) / n^k."
+in_words_by = "this goal's maintainer, from the Lean statement; not the source's text"

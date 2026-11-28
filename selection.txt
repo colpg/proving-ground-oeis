@@ -1,0 +1,23 @@
+# The OEIS numbers of this goal's first batch: every tenth, by number, of the 198 files of
+# Formal Conjectures' OEIS folder that hold an open statement and whose copies built in the trial
+# (colpg/proving-ground-oeis-trial, run 46162023062).
+40
+5132
+38098
+67599
+72200
+86766
+101779
+108569
+110835
+114216
+120424
+167918
+190969
+214560
+219838
+230241
+233549
+237578
+245212
+262781

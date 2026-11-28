@@ -1,0 +1,17 @@
+id = "a214560_conjecture"
+kind = "settle"
+theorem = "OeisGoal.a214560_conjecture"
+statement = "OeisGoal.a214560_conjecture.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Prove it or refute it: its truth is not known to this goal. The statement is `OeisA214560.conjecture` of Formal Conjectures, read here against Mathlib v4.36.0 and not against the Mathlib it was written for. Its file is Oeis/A214560.lean. It was tagged open on 2026-11-27; look for a later result before you spend time."
+
+[source]
+id = "OEIS A214560"
+address = "https://oeis.org/A214560"
+formal_conjectures = "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/214560.lean"
+open_checked = "2026-11-27"
+in_words = "The number of zeros in the binary expansion of n^2 tends to infinity: for every bound x, all large enough n have more than x zeros."
+in_words_by = "this goal's maintainer, from the Lean statement; not the source's text"

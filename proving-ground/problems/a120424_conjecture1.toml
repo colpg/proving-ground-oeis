@@ -1,0 +1,17 @@
+id = "a120424_conjecture1"
+kind = "settle"
+theorem = "OeisGoal.a120424_conjecture1"
+statement = "OeisGoal.a120424_conjecture1.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Prove it or refute it: its truth is not known to this goal. The statement is `OeisA120424.conjecture1` of Formal Conjectures, read here against Mathlib v4.36.0 and not against the Mathlib it was written for. Its file is Oeis/A120424.lean. It was tagged open on 2026-11-27; look for a later result before you spend time."
+
+[source]
+id = "OEIS A120424"
+address = "https://oeis.org/A120424"
+formal_conjectures = "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/120424.lean"
+open_checked = "2026-11-27"
+in_words = "Let f halve even numbers and leave odd numbers alone, and let a(0) = 1, a(1) = 3, a(n+2) = f(a(n+1)) + f(a(n)). The share of even terms among the first n terms tends to 1/2."
+in_words_by = "this goal's maintainer, from the Lean statement; not the source's text"

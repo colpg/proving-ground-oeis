@@ -1,0 +1,17 @@
+id = "a114216_conjecture"
+kind = "settle"
+theorem = "OeisGoal.a114216_conjecture"
+statement = "OeisGoal.a114216_conjecture.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Prove it or refute it: its truth is not known to this goal. The statement is `OeisA114216.conjecture` of Formal Conjectures, read here against Mathlib v4.36.0 and not against the Mathlib it was written for. Its file is Oeis/A114216.lean. It was tagged open on 2026-11-27; look for a later result before you spend time."
+
+[source]
+id = "OEIS A114216"
+address = "https://oeis.org/A114216"
+formal_conjectures = "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/114216.lean"
+open_checked = "2026-11-27"
+in_words = "Let a(0) = 0, and let a(n) be the largest odd divisor of a(n-1) + p(n). Then a(n) is not 1 for any n > 33900."
+in_words_by = "this goal's maintainer, from the Lean statement; not the source's text"

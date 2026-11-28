@@ -1,0 +1,17 @@
+id = "a190969_conjecture_1"
+kind = "settle"
+theorem = "OeisGoal.a190969_conjecture_1"
+statement = "OeisGoal.a190969_conjecture_1.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Prove it or refute it: its truth is not known to this goal. The statement is `OeisA190969.conjecture_1` of Formal Conjectures, read here against Mathlib v4.36.0 and not against the Mathlib it was written for. Its file is Oeis/A190969.lean. It was tagged open on 2026-11-27; look for a later result before you spend time."
+
+[source]
+id = "OEIS A190969"
+address = "https://oeis.org/A190969"
+formal_conjectures = "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/190969.lean"
+open_checked = "2026-11-27"
+in_words = "Let a(0) = 0, a(1) = 1, a(n+2) = 5*a(n+1) - 8*a(n). For every odd prime p, the sum over k from 0 to p - 1 of a(4k) * C(2k, k)^3 / (-4096)^k is 0 modulo p^2."
+in_words_by = "this goal's maintainer, from the Lean statement; not the source's text"

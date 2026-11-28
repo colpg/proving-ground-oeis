@@ -1,0 +1,17 @@
+id = "a237578_conjecture_3"
+kind = "settle"
+theorem = "OeisGoal.a237578_conjecture_3"
+statement = "OeisGoal.a237578_conjecture_3.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Prove it or refute it: its truth is not known to this goal. The statement is `OeisA237578.conjecture_3` of Formal Conjectures, read here against Mathlib v4.36.0 and not against the Mathlib it was written for. Its file is Oeis/A237578.lean. It was tagged open on 2026-11-27; look for a later result before you spend time."
+
+[source]
+id = "OEIS A237578"
+address = "https://oeis.org/A237578"
+formal_conjectures = "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/237578.lean"
+open_checked = "2026-11-27"
+in_words = "For every n >= 1 there is a k >= 1 with k < 3 * sqrt(n) + 3 such that pi(k*n) is prime."
+in_words_by = "this goal's maintainer, from the Lean statement; not the source's text"

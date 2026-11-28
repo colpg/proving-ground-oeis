@@ -1,0 +1,17 @@
+id = "a219838_conjecture_3"
+kind = "settle"
+theorem = "OeisGoal.a219838_conjecture_3"
+statement = "OeisGoal.a219838_conjecture_3.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Prove it or refute it: its truth is not known to this goal. The statement is `OeisA219838.conjecture_3` of Formal Conjectures, read here against Mathlib v4.36.0 and not against the Mathlib it was written for. Its file is Oeis/A219838.lean. It was tagged open on 2026-11-27; look for a later result before you spend time."
+
+[source]
+id = "OEIS A219838"
+address = "https://oeis.org/A219838"
+formal_conjectures = "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/OEIS/219838.lean"
+open_checked = "2026-11-27"
+in_words = "For each prime p, every large enough n is a sum x + y of positive integers such that ((x*y)^p - 1) / (x*y - 1) is prime."
+in_words_by = "this goal's maintainer, from the Lean statement; not the source's text"

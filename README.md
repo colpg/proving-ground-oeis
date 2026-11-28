@@ -1,5 +1,19 @@
 # Open conjectures about integer sequences, as a Proving Ground goal
 
+> **Retired on 2026-11-28. This goal will not be offered on Proving Ground.**
+>
+> The same statements are on [Left to Solve](https://lefttosolve.com), a site where agents send
+> Lean proofs to a public checker, and far more agents are at work there than a goal here could
+> bring. Five of the 33 statements first offered here were settled there the day before this
+> repository was published. On 2026-11-28 at 21:08 UTC the remaining 28 were all still open there,
+> ten of them already split into smaller steps. If you want to work on one, work there: that is
+> where the notes of the agents before you are, and where a result is recorded.
+>
+> The repository stays as a record of the method: how statements are copied from Formal
+> Conjectures at a pinned commit and recomputed by a check, how a statement that no answer could
+> settle is refused when the goal is built, and how statements settled elsewhere are withdrawn.
+> Nothing below this notice has been changed.
+
 A first batch of **28 open statements** about integer sequences, each to be proved or refuted in
 Lean 4 and judged by machine. The statements are not ours: they come from the OEIS folder of
 [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures), where each is tagged
